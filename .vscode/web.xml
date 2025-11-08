@@ -1,0 +1,14 @@
+<web-app>
+  <servlet>
+    <servlet-name>InputServlet</servlet-name>
+    <servlet-class>InputServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>InputServlet</servlet-name>
+    <url-pattern>/submit</url-pattern>
+  </servlet-mapping>
+  <!-- Welcome file -->
+  <welcome-file-list>
+    <welcome-file>input.jsp</welcome-file>
+  </welcome-file-list>
+</web-app>
